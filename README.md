@@ -1,24 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tiptap Search - Next.js Rich Text Editor
+
+This is a [Next.js 16](https://nextjs.org) project with [Tiptap](https://tiptap.dev) rich text editor integration, featuring TypeScript and Tailwind CSS.
+
+## Features
+
+- ⚡ Next.js 16 with App Router
+- 🎨 Tailwind CSS 4 for styling
+- 📝 Tiptap rich text editor with markdown support
+- 🔧 TypeScript for type safety
+- 📊 Mathematics rendering with KaTeX
+- 🎯 Multiple Tiptap extensions:
+  - StarterKit (basic functionality)
+  - Markdown parser and exporter
+  - Table support
+  - YouTube embeds
+  - Image handling
+  - Mentions
+  - Highlight
+  - Task lists
+  - Mathematics
+  - Details/Summary collapsible sections
+  - Custom React node views
 
 ## Getting Started
 
-First, run the development server:
+First, install dependencies:
+
+```bash
+npm install
+```
+
+Then run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The main Tiptap editor component is located in `src/app/Tiptap.tsx`. You can modify this file to customize the editor functionality.
 
 ## Learn More
 
