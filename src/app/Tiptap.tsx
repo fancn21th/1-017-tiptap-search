@@ -25,8 +25,6 @@ import {
 import StarterKit from "@tiptap/starter-kit";
 import React, { useState } from "react";
 
-import { mdContent } from "./content";
-
 // Custom React component for demonstration
 interface CustomReactComponentProps {
   node: {
@@ -102,7 +100,7 @@ const CustomReactNode = Node.create({
   }),
 });
 
-const TiptapMarkdownEditor = () => {
+const TiptapMarkdownEditor = ({ mdContent }: { mdContent: string }) => {
   const [markdownInput, setMarkdownInput] = useState(mdContent);
   const [error, setError] = useState<string | null>(null);
 
