@@ -163,6 +163,9 @@ const TiptapMarkdownEditor = ({ mdContent }: { mdContent: string }) => {
 
     try {
       setError(null);
+
+      console.log("Parsing markdown input:", markdownInput);
+
       editor.commands.setContent(markdownInput, { contentType: "markdown" });
     } catch (err) {
       console.error(err);
