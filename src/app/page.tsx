@@ -2,14 +2,14 @@
 
 import { useEffect, useState } from "react";
 import Tiptap from "./Tiptap";
-import { mdContent } from "./content";
+import { mdContent, extractions } from "./content";
 import { mdMark } from "./utils/md-mark";
 
 export default function Home() {
   const [content, setContent] = useState<string | null>(null);
 
   useEffect(() => {
-    mdMark(mdContent).then((res) => setContent(res.toString()));
+    mdMark(mdContent, extractions).then((res) => setContent(res.toString()));
   }, []);
 
   return (
