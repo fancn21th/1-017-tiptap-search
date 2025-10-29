@@ -227,7 +227,7 @@ const TiptapMarkdownEditor = ({
       <div className="split">
         <div className="plain-text-panel">
           <div className="panel-label">Markdown Input</div>
-          {plainText}
+          <pre>{plainText}</pre>
         </div>
 
         <div className="input-panel">
