@@ -50,7 +50,7 @@ export const Highlight = Mark.create({
   renderMarkdown: (node, helpers) => {
     const content = helpers.renderChildren(node.content || []);
     // Wrap serialized children in == delimiters
-    return `==${content}==`;
+    return `${content}`;
   },
 
   addCommands() {
