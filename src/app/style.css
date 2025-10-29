@@ -13,7 +13,8 @@
 }
 
 .markdown-parser-demo .input-panel,
-.markdown-parser-demo .editor-panel {
+.markdown-parser-demo .editor-panel,
+.markdown-parser-demo .plain-text-panel {
   flex: 1 1 50%;
   display: flex;
   flex-direction: column;

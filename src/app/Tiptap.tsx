@@ -7,7 +7,8 @@ import {
   DetailsContent,
   DetailsSummary,
 } from "@tiptap/extension-details";
-import { Highlight } from "@tiptap/extension-highlight";
+// import { Highlight } from "@tiptap/extension-highlight";
+import { Highlight } from "./highlight";
 import { Image } from "@tiptap/extension-image";
 import { TaskItem, TaskList } from "@tiptap/extension-list";
 import { Mathematics } from "@tiptap/extension-mathematics";
@@ -100,7 +101,13 @@ const CustomReactNode = Node.create({
   }),
 });
 
-const TiptapMarkdownEditor = ({ mdContent }: { mdContent: string }) => {
+const TiptapMarkdownEditor = ({
+  plainText,
+  mdContent,
+}: {
+  plainText: string;
+  mdContent: string;
+}) => {
   const [markdownInput, setMarkdownInput] = useState(mdContent);
   const [error, setError] = useState<string | null>(null);
 
@@ -218,6 +225,11 @@ const TiptapMarkdownEditor = ({ mdContent }: { mdContent: string }) => {
       {error && <div className="error">{error}</div>}
 
       <div className="split">
+        <div className="plain-text-panel">
+          <div className="panel-label">Markdown Input</div>
+          {plainText}
+        </div>
+
         <div className="input-panel">
           <div className="panel-label">Markdown Input</div>
           <textarea

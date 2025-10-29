@@ -10,7 +10,7 @@ const insertMark = (input: string, ranges: { s: number; e: number }[]) => {
       result.push(input.slice(lastIndex, s));
     }
     // 添加标记内容
-    result.push(`<mark>${input.slice(s, e)}</mark>`);
+    result.push(`==${input.slice(s, e)}==`);
     lastIndex = e;
   });
 
